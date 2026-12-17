@@ -1,0 +1,41 @@
+{
+  "00-warning": "This API is for personal use only.",
+  "0-legal-notice": "Please link back to Remotive.",
+  "job-count": 3,
+  "total-job-count": 3,
+  "jobs": [
+    {
+      "id": 2069746,
+      "url": "https://remotive.com/remote-jobs/software-development/senior-flutter-engineer-2069746?utm_source=api&utm_medium=feed",
+      "title": "Senior Flutter Engineer",
+      "company_name": "Acme &amp; Sons",
+      "company_logo": "https://remotive.com/job/2069746/logo",
+      "category": "Software Development",
+      "tags": ["Flutter", "dart", "Firebase", " flutter "],
+      "job_type": "full_time",
+      "publication_date": "2026-12-14T20:34:41",
+      "candidate_required_location": "Europe, UK",
+      "salary": "$120k - $150k",
+      "description": "<p class=\"h1\" style=\"line-height:1.38\">We build <b>mobile apps</b> with Flutter&nbsp;and Dart.</p><ul><li>Ship features weekly</li><li>Own CI/CD pipelines</li></ul><script>alert(1)</script>"
+    },
+    {
+      "id": 2069747,
+      "url": "https://remotive.com/remote-jobs/data/data-analyst-2069747",
+      "title": "Data Analyst",
+      "company_name": "Numbers Inc",
+      "category": "Data",
+      "tags": [],
+      "publication_date": "2026-12-01T08:00:00",
+      "candidate_required_location": "Worldwide",
+      "description": "<p>SQL and dashboards.</p>"
+    },
+    {
+      "id": 2069748,
+      "title": "Broken entry without a URL",
+      "company_name": "Nowhere",
+      "tags": [],
+      "publication_date": "2026-12-01T08:00:00",
+      "description": ""
+    }
+  ]
+}

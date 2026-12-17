@@ -1,0 +1,17 @@
+name: job_radar_worker
+description: Job Radar MV3 service worker, compiled with `dart compile js`.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  job_core:
+    path: ../packages/job_core
+  web: ^1.1.0
+
+dev_dependencies:
+  coverage: ^1.9.0
+  lints: ^4.0.0
+  test: ^1.25.0

@@ -1,0 +1,12 @@
+[
+  {
+    "position": "ML Engineer",
+    "company": "Deep Co",
+    "link": "https://deep.example.net/careers/ml?gclid=abc&team=ai",
+    "description": "Machine learning in production.",
+    "location": "Remote - US",
+    "remote": "yes",
+    "skills": "python, machine learning, pytorch",
+    "published_at": 1797300000
+  }
+]

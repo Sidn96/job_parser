@@ -1,0 +1,36 @@
+[
+  {
+    "last_updated": 1797340814,
+    "legal": "API Terms of Service: please link back to Remote OK."
+  },
+  {
+    "slug": "remote-senior-dart-developer-globex-1139005",
+    "id": "1139005",
+    "epoch": 1797340814,
+    "date": "2026-12-15T13:20:14+00:00",
+    "company": "Globex",
+    "company_logo": "",
+    "position": "Senior Dart Developer",
+    "tags": ["dart", "flutter", "backend"],
+    "description": "<p>TheÂ <b>Dart Developer</b>Â builds our server. Weâ\u0080\u0099re remote-first.</p>",
+    "location": "Worldwide",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-dart-developer-globex-1139005",
+    "original": true,
+    "verified": true,
+    "salary_min": 0,
+    "salary_max": 0,
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-dart-developer-globex-1139005/"
+  },
+  {
+    "slug": "remote-php-developer-initech-1139006",
+    "id": "1139006",
+    "epoch": 1797254414,
+    "company": "Initech",
+    "position": "PHP Developer",
+    "tags": ["php", "laravel"],
+    "description": "&lt;p&gt;Legacy PHP &amp;amp; Laravel.&lt;/p&gt;",
+    "location": "",
+    "url": "https://remoteok.com/remote-jobs/remote-php-developer-initech-1139006"
+  },
+  "not an object"
+]

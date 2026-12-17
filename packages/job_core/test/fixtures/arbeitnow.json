@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "slug": "flutter-entwickler-berlin-295459",
+      "company_name": "Beispiel GmbH",
+      "title": "Flutter Entwickler (m/w/d)",
+      "description": "<p>Du entwickelst Apps mit Flutter.</p><p>Remote möglich.</p>",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/beispiel-gmbh/flutter-entwickler-berlin-295459",
+      "tags": ["Software Development", "Mobile"],
+      "job_types": ["Full Time"],
+      "location": "Berlin",
+      "created_at": 1797418852
+    },
+    {
+      "slug": "seo-manager-hanover-295460",
+      "company_name": "Better Sell Online GmbH",
+      "title": "SEO Manager",
+      "description": "<p>SEO.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/better-sell-online-gmbh/seo-manager-hanover-295460#apply",
+      "tags": [],
+      "job_types": [],
+      "location": "Hanover",
+      "created_at": 1797332452
+    }
+  ],
+  "links": {"first": "https://www.arbeitnow.com/api/job-board-api?page=1", "next": null},
+  "meta": {"current_page": 1}
+}

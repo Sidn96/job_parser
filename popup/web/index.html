@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Job Radar</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="skeleton.css">
+  <!-- MV3 CSP forbids inline scripts: everything is loaded from files. -->
+  <script src="boot.js"></script>
+</head>
+<body>
+  <!-- Shown until Flutter paints its first frame (removed from Dart). -->
+  <div id="skeleton" aria-busy="true" aria-label="Loading jobs">
+    <div class="sk-header">
+      <div class="sk-title">Job Radar</div>
+      <div class="sk-dot"></div><div class="sk-dot"></div>
+    </div>
+    <div class="sk-search"></div>
+    <div class="sk-card"><div class="sk-line w70"></div><div class="sk-line w40"></div><div class="sk-line w90"></div></div>
+    <div class="sk-card"><div class="sk-line w60"></div><div class="sk-line w30"></div><div class="sk-line w80"></div></div>
+    <div class="sk-card"><div class="sk-line w75"></div><div class="sk-line w45"></div><div class="sk-line w85"></div></div>
+  </div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

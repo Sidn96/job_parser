@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss">
+  <channel>
+    <title>We Work Remotely: Remote jobs</title>
+    <link>https://weworkremotely.com/remote-jobs.rss</link>
+    <item>
+      <media:content url="https://example.com/logo.gif" type="image/png"/>
+      <title>Hooli: Senior Mobile Engineer (Flutter)</title>
+      <region>Anywhere in the World</region>
+      <country></country>
+      <skills>Flutter, Dart,  iOS</skills>
+      <category>Programming</category>
+      <type>Full-Time</type>
+      <description>&lt;img src="https://example.com/logo.gif" /&gt;
+&lt;p&gt;&lt;strong&gt;Headquarters:&lt;/strong&gt; Palo Alto&lt;/p&gt;
+&lt;p&gt;We are hiring a mobile engineer to lead our Flutter app. You will mentor engineers.&lt;/p&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 09:40:00 +0000</pubDate>
+      <guid>https://weworkremotely.com/remote-jobs/hooli-senior-mobile-engineer-flutter</guid>
+      <link>https://weworkremotely.com/remote-jobs/hooli-senior-mobile-engineer-flutter?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-programming-jobs</link>
+    </item>
+    <item>
+      <title>No company separator here</title>
+      <region>USA Only</region>
+      <category>Design</category>
+      <description><![CDATA[<p>Design things.</p>]]></description>
+      <pubDate>Tue, 15 Dec 2026 10:00:00 GMT</pubDate>
+      <guid>https://weworkremotely.com/remote-jobs/design-things</guid>
+    </item>
+    <item>
+      <title>Pied Piper: Missing link</title>
+      <guid isPermaLink="false">12345</guid>
+    </item>
+  </channel>
+</rss>

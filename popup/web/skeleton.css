@@ -1,0 +1,47 @@
+/* Native placeholder painted instantly while Flutter boots. Colours mirror
+   the app theme (lib/app/theme.dart): seed #1565C0, light and dark. */
+:root {
+  --bg: #fdfbff;
+  --surface: #f0f0f7;
+  --line: #dfe2eb;
+  --text: #1a1c1e;
+  --accent: #1565c0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111318;
+    --surface: #1d2024;
+    --line: #2b2f36;
+    --text: #e2e2e9;
+    --accent: #a8c7ff;
+  }
+}
+html, body { margin: 0; padding: 0; background: var(--bg); }
+/* Chrome sizes the toolbar popup from <html>. Flutter makes <body>
+   position: fixed, which leaves <html> 0px tall (a tiny empty popup), so the
+   popup size goes on <html> itself. */
+html:not(.options-page) { width: 400px; height: 580px; overflow: hidden; }
+html:not(.options-page) body { width: 400px; height: 580px; overflow: hidden; }
+html.options-page body { width: 100vw; height: 100vh; }
+
+#skeleton {
+  box-sizing: border-box;
+  position: fixed; inset: 0;
+  padding: 12px 16px;
+  font: 500 18px/1.2 Roboto, system-ui, sans-serif;
+  color: var(--text);
+}
+html.options-page #skeleton { max-width: 720px; margin: 0 auto; }
+.sk-header { display: flex; align-items: center; gap: 12px; height: 40px; margin-bottom: 8px; }
+.sk-title { flex: 1; color: var(--accent); }
+.sk-dot { width: 24px; height: 24px; border-radius: 50%; background: var(--line); }
+.sk-search { height: 44px; border-radius: 22px; background: var(--surface); margin-bottom: 12px; }
+.sk-card { border-radius: 12px; background: var(--surface); padding: 14px; margin-bottom: 10px; }
+.sk-line { height: 12px; border-radius: 6px; background: var(--line); margin: 6px 0 10px; }
+.w30 { width: 30%; } .w40 { width: 40%; } .w45 { width: 45%; } .w60 { width: 60%; }
+.w70 { width: 70%; } .w75 { width: 75%; } .w80 { width: 80%; } .w85 { width: 85%; } .w90 { width: 90%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .sk-line { animation: pulse 1.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.45; } }
+}

@@ -1,0 +1,23 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Custom Jobs",
+  "items": [
+    {
+      "id": "1",
+      "url": "https://custom.example.org/jobs/1/",
+      "title": "React Native Developer",
+      "content_html": "<p>React Native and TypeScript.</p>",
+      "date_published": "2026-12-12T09:00:00-05:00",
+      "tags": ["react native", "typescript"],
+      "authors": [{"name": "Custom Co"}]
+    },
+    {
+      "id": "2",
+      "url": "https://custom.example.org/jobs/2",
+      "title": "Legacy author field",
+      "content_text": "Plain text body.",
+      "author": {"name": "Old Co"}
+    },
+    {"id": "3", "title": "No url"}
+  ]
+}

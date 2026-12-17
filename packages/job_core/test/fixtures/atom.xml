@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Jobs</title>
+  <entry>
+    <title type="html">Backend Engineer &amp;amp; SRE</title>
+    <link rel="self" href="https://jobs.example.com/feed/1.xml"/>
+    <link rel="alternate" href="https://jobs.example.com/jobs/1?ref=atom"/>
+    <id>urn:uuid:1</id>
+    <published>2026-12-10T12:00:00Z</published>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <author><name>Example Corp</name></author>
+    <category term="Go"/>
+    <category term="Kubernetes"/>
+    <summary type="html">&lt;p&gt;Run k8s clusters.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Only self link</title>
+    <link rel="self" href="https://jobs.example.com/jobs/2"/>
+    <updated>2026-12-09T12:00:00+02:00</updated>
+    <content type="html">&lt;p&gt;Content wins over summary.&lt;/p&gt;</content>
+    <summary>ignored</summary>
+  </entry>
+</feed>
